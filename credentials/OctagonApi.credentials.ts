@@ -23,7 +23,7 @@ export class OctagonApi implements ICredentialType {
 	properties: INodeProperties[] = [
 		{
 			displayName:
-				'Get your free Octagon API Key at: <a href="https://app.octagonai.co/signup" target="_blank">app.octagonai.co/signup</a>',
+				'Get your free Octagon API Key at: <a href="https://app.octagonai.co/signup?utm_source=n8n&amp;utm_medium=plugin&amp;utm_campaign=node" target="_blank">app.octagonai.co/signup</a>',
 			name: 'notice',
 			type: 'notice',
 			default: '',
