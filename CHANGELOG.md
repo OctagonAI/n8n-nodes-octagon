@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.5] - 2026-12-18
+
+### Changed
+
+- Prediction-markets queries no longer require a `https://kalshi.com/markets/` URL. Kalshi event tickers, Polymarket event URLs and market-search questions are sent to the API, which validates the reference and explains a ticker it cannot resolve.
+- The sign-up link in the credential help text carries UTM parameters, so accounts created from the n8n node are attributed to it.
+
 ## [1.1.3] - 2026-05-29
 
 ### Changed
